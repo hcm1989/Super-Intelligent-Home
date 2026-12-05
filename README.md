@@ -41,12 +41,12 @@ Clients (web and desktop) communicate **only** with the FastAPI gateway. The gat
 
 Photos and updates from the development process (from [@heldercmateus](https://x.com/heldercmateus)):
 
-### Electrical Switchboard Preparation
-![Switchboard](https://pbs.twimg.com/media/GpkVdEzWUAAzQgW.jpg)
+### Installed System with Tron Mode Lighting
+![Tron Mode](https://pbs.twimg.com/media/G93aG-RXoAAYb6K.jpg)
 
-*Preparing the electrical switchboard for smart control (relays, labels D1–D9 / K1–K9).*
+*Installed electrical cabinet with the system running in Tron mode lighting.*
 
-[View post](https://x.com/heldercmateus/status/1916588944265035862)
+[View post](https://x.com/heldercmateus/status/2008000844416086118)
 
 ### Custom Smart Home Control Hub Prototype
 ![Control Hub](https://pbs.twimg.com/media/HNWXC0KW0AAT5h2.jpg)
