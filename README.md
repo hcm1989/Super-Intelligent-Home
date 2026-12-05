@@ -39,16 +39,35 @@ Clients (web and desktop) communicate **only** with the FastAPI gateway. The gat
 
 ## Project Photos
 
-> Photos of the hardware, electrical board, and dashboards will be added here.
+Photos and updates from the development process (from [@heldercmateus](https://x.com/heldercmateus)):
 
-<!-- 
-Example:
-![Electrical Board](images/board.jpg)
-*Main electrical board with Sabretooth and Mystique modules.*
+### Electrical Switchboard Preparation
+![Switchboard](https://pbs.twimg.com/media/GpkVdEzWUAAzQgW.jpg)
 
-![Dashboard](images/dashboard.png)
-*Web dashboard showing real-time power and device status.*
--->
+*Preparing the electrical switchboard for smart control (relays, labels D1–D9 / K1–K9).*
+
+[View post](https://x.com/heldercmateus/status/1916588944265035862)
+
+### Custom Smart Home Control Hub Prototype
+![Control Hub](https://pbs.twimg.com/media/HNWXC0KW0AAT5h2.jpg)
+
+*Custom Smart Home control hub with relays, fans, ESP32, and expansion options.*
+
+[View post](https://x.com/heldercmateus/status/2077732885193171250)
+
+### Mystique Energy Meter Module
+![Mystique](https://pbs.twimg.com/media/HX07SMuW4AAY9S-.jpg)
+
+*Mystique module (ESP-01 + RS485 converter) that reads the home energy meter. Real hardware vs. 3D model.*
+
+[View post](https://x.com/heldercmateus/status/2124920073379028996)
+
+### Energy Bill Verification
+[View post about meter vs supplier bill comparison](https://x.com/heldercmateus/status/2124674591750496656)
+
+---
+
+> More photos can be uploaded locally to the `images/` folder and embedded here.
 
 ## Related Portfolio
 
