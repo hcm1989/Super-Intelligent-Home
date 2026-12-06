@@ -39,7 +39,17 @@ Clients (web and desktop) communicate **only** with the FastAPI gateway. The gat
 
 ## Project Photos
 
-Photos and updates from the development process (from [@heldercmateus](https://x.com/heldercmateus)):
+### Local Photos
+
+![New installation](images/new.jpeg)
+
+*Current installation of the system.*
+
+![Previous setup](images/old.jpeg)
+
+*Earlier version of the hardware setup.*
+
+### Photos from development process (from [@heldercmateus](https://x.com/heldercmateus))
 
 ### Installed System with Tron Mode Lighting
 ![Tron Mode](https://pbs.twimg.com/media/G93aG-RXoAAYb6K.jpg)
@@ -64,10 +74,6 @@ Photos and updates from the development process (from [@heldercmateus](https://x
 
 ### Energy Bill Verification
 [View post about meter vs supplier bill comparison](https://x.com/heldercmateus/status/2124674591750496656)
-
----
-
-> More photos can be uploaded locally to the `images/` folder and embedded here.
 
 ## Related Portfolio
 
