@@ -83,7 +83,7 @@ This project is part of the work showcased in the personal portfolio:
 
 ## Notes
 
-- Most individual component repositories are currently private. This umbrella repository provides a public overview and links.
+- This repository provides a public overview and links to all the component repositories.
 - MQTT topics use the prefix `qe/asteroid-m/` (and `qe/apocalypse/` for the Jetson).
 - **Security**: Never commit passwords, API tokens, MQTT credentials, local IP addresses, or certificates. Always use environment variables, `.env` files (gitignored), or local secrets. This repository and the public documentation contain no real credentials.
 - The system is under active development.
